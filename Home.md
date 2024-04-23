@@ -26,10 +26,10 @@ La revue de code est une pratique essentielle dans le processus de développemen
 ## Index
 
 ### 1. Configuration
-[lien vers la configuration de l'environnement](https://github.com/SamKryszto/LLM-code-review-bot-assistant/wiki/Configuration)
+[lien vers la configuration de l'environnement](https://github.com/ouniali/LLM-code-review-bot-assistant/wiki/Configuration)
 
 ### 2. Outils technologiques
-[lien vers les outils technologiques](https://github.com/SamKryszto/LLM-code-review-bot-assistant/wiki/Outils-technologiques)
+[lien vers les outils technologiques](https://github.com/ouniali/LLM-code-review-bot-assistant/wiki/Outils-technologiques)
 
 
 
